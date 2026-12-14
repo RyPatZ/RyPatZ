@@ -9,7 +9,7 @@
 
 ### Hi, I'm Patrick 👋
 
-- 🏗️ Senior Integration Developer at Bank of New Zealand: the part of software nobody notices until it breaks.
+- 🏗️ Senior Integration Developer at Bank of New Zealand. 
 - 🌙 After hours I build small things people can see and touch. Most use AI for one specific job, and most started because something annoyed me.
 - 🎓 Computer Science, Victoria University of Wellington.
 
