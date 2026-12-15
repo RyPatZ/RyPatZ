@@ -38,6 +38,6 @@
   <text x="1034" y="186" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#8b949e" letter-spacing="1">41.29°S 174.78°E</text>
   <text x="64" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" letter-spacing="3" fill="#8b949e">WELLINGTON, AOTEAROA NEW ZEALAND</text>
   <text x="58" y="222" font-family="Georgia,'Times New Roman',serif" font-size="112" fill="#f0ede6" letter-spacing="-3">Patrick Zhang</text>
-  <text x="64" y="282" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="28" fill="#8b949e">Infrastructure by day. Small, strange, useful AI tools by night.</text>
-  <text x="64" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#f0ede6"><tspan fill="#f97316">›</tspan> currently: teaching a phone camera to judge my squats<tspan class="cur" fill="#f97316"> ▍</tspan></text>
+  <text x="64" y="282" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="28" fill="#8b949e">Integration developer at BNZ. AI side projects at home.</text>
+  <text x="64" y="352" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" fill="#f0ede6"><tspan fill="#f97316">›</tspan> currently: trying to get a phone camera to count squats properly<tspan class="cur" fill="#f97316"> ▍</tspan></text>
 </svg>
